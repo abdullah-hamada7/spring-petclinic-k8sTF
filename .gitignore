@@ -1,0 +1,28 @@
+# Terraform-generated directories
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files
+*.tfstate
+*.tfstate.*.backup
+
+# Terraform crash log files
+crash.log
+
+# Sensitive variable files (if not managed securely otherwise)
+*.tfvars
+*.tfvars.json
+
+# Terraform override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan files (if saved to disk)
+*.tfplan
+
+# Local Terraform CLI configuration files
+.terraformrc
+terraform.rc
+terraform.tfstate.backup
